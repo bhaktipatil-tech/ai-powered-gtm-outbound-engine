@@ -61,6 +61,21 @@ The AI prompt was designed to:
 
 The output was reviewed as a draft, not used in a live campaign.
 
+
+## Workflow Screenshots
+
+### 1. Contact Discovery and Email Enrichment
+
+The workflow identifies relevant GTM and Revenue Operations professionals across five industrial automation companies and enriches their contact records.
+
+![Outbound workflow](images/outbound-workflow.png)
+
+### 2. AI-Powered Email Personalization
+
+Contact-specific email drafts are generated using company research, professional roles, and relevant business context. Sending was simulated; no real emails were sent.
+
+![AI personalization](images/ai-personalization.png)
+
 ## Project Results
 
 | Workflow metric | Result |
